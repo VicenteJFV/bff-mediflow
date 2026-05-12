@@ -19,6 +19,7 @@ public class PatientBffController {
         return List.of(
                 Map.of("id", 1, "name", "Ana Silva", "lastVisit", "2025-10-12"),
                 Map.of("id", 2, "name", "Carlos Gomez", "lastVisit", "2025-11-05"),
-                Map.of("id", 3, "name", "Laura Perez", "lastVisit", "2026-01-20"));
+                Map.of("id", 3, "name", "Laura Perez", "lastVisit", "2026-01-20"),
+                Map.of("id", 4, "name", "Vicente Farías", "lastVisit", "2026-01-20"));
     }
 }
